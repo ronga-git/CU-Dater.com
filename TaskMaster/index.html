@@ -87,6 +87,7 @@
       background-clip:text; margin-bottom:.85rem;
     }
     .hero p { font-size:1.15rem; color:var(--muted); max-width:540px; margin:0 auto 2.5rem; }
+    .hero-btns-top { margin-bottom:2.25rem; }
     .hero-btns { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; margin-bottom:2rem; }
 
     .btn-play {
@@ -100,15 +101,16 @@
     .btn-play:hover { transform:translateY(-2px); box-shadow:0 8px 30px rgba(0,166,81,0.5); }
     .btn-apple {
       display:inline-flex; align-items:center; gap:.75rem;
-      background:linear-gradient(135deg,#1c1c1e 0%,#3a3a3c 100%);
+      background:linear-gradient(135deg,#0A84FF 0%,#0058D0 100%);
       color:#fff; font-weight:700; padding:.85rem 1.75rem;
       border-radius:14px; text-decoration:none; font-size:.95rem;
-      border:1px solid rgba(255,255,255,0.15);
       transition:transform .2s, box-shadow .2s;
-      box-shadow:0 4px 20px rgba(0,0,0,0.4);
+      box-shadow:0 4px 20px rgba(10,132,255,0.35);
     }
-    .btn-apple:hover { transform:translateY(-2px); box-shadow:0 8px 30px rgba(0,0,0,0.5); border-color:rgba(255,255,255,0.3); }
-    .store-icon { font-size:1.6rem; line-height:1; }
+    .btn-apple:hover { transform:translateY(-2px); box-shadow:0 8px 30px rgba(10,132,255,0.5); }
+    .store-icon { font-size:1.6rem; line-height:1; display:inline-flex; }
+    .apple-svg { width:1.55rem; height:1.55rem; display:block; }
+    .platform-icon .apple-svg { width:3rem; height:3rem; margin:0 auto; }
     .store-text { text-align:left; }
     .store-text small { display:block; font-size:.65rem; opacity:.75; letter-spacing:.5px; text-transform:uppercase; }
     .store-text strong { font-size:1rem; display:block; }
@@ -184,7 +186,7 @@
     }
     .platform-card:hover { border-color:rgba(126,231,255,0.3); transform:translateY(-4px); }
     .platform-card.android { border-top:3px solid #00a651; }
-    .platform-card.ios     { border-top:3px solid #aaaaaa; }
+    .platform-card.ios     { border-top:3px solid #0A84FF; }
     .platform-icon { font-size:3rem; margin-bottom:1rem; }
     .platform-card h3 { font-size:1.3rem; font-weight:700; margin-bottom:.5rem; }
     .platform-card p { color:var(--muted); font-size:.9rem; margin-bottom:1.5rem; }
@@ -286,12 +288,7 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-content">
-    <span class="hero-badge">SPCoolApps</span>
-    <br/>
-    <img class="hero-logo" src="images/logo.svg" alt="TaskMaster"/>
-    <h1>TaskMaster</h1>
-    <p>Organize smarter. Prioritize by color. Stay ahead of every deadline. Available on Android and iOS.</p>
-    <div class="hero-btns">
+    <div class="hero-btns hero-btns-top">
       <a class="btn-play" href="https://play.google.com/store/apps/details?id=com.skypics.spcoolapps.taskmaster.v3" target="_blank" rel="noopener">
         <span class="store-icon">▶</span>
         <span class="store-text">
@@ -300,13 +297,18 @@
         </span>
       </a>
       <a class="btn-apple" href="https://apps.apple.com/us/app/taskmaster-go/id6780378988" target="_blank" rel="noopener">
-        <span class="store-icon"></span>
+        <span class="store-icon"><svg class="apple-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></span>
         <span class="store-text">
           <small>Download on the</small>
           <strong>App Store</strong>
         </span>
       </a>
     </div>
+    <span class="hero-badge">SPCoolApps</span>
+    <br/>
+    <img class="hero-logo" src="images/logo.svg" alt="TaskMaster"/>
+    <h1>TaskMaster</h1>
+    <p>Organize smarter. Prioritize by color. Stay ahead of every deadline. Available on Android and iOS.</p>
     <div class="priority-pills">
       <span class="pill pill-red">🔴 High Priority</span>
       <span class="pill pill-yellow">🟡 Medium</span>
@@ -427,7 +429,7 @@
       </div>
 
       <div class="platform-card ios">
-        <div class="platform-icon"></div>
+        <div class="platform-icon"><svg class="apple-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></div>
         <h3>iPhone</h3>
         <p>Native SwiftUI app. iOS 16 and above. iPhone only.</p>
         <div class="platform-tags">
@@ -436,7 +438,7 @@
           <span class="ptag">iPhone</span>
         </div>
         <a class="btn-apple" href="https://apps.apple.com/us/app/taskmaster-go/id6780378988" target="_blank" rel="noopener">
-          <span class="store-icon"></span>
+          <span class="store-icon"><svg class="apple-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></span>
           <span class="store-text">
             <small>Download on the</small>
             <strong>App Store</strong>
