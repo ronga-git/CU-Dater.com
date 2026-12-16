@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Page not found — CU-Dater</title>
+  <script>
+    // GitHub Pages is case-sensitive: /taskmaster is a different path from /TaskMaster.
+    // This page is served for every unknown URL, so fix the casing of known
+    // folders here and redirect (e.g. /taskmaster -> /TaskMaster/, /spcoolapps/x -> /SPCoolApps/x).
+    (function () {
+      var dirs = ['TaskMaster', 'SPCoolApps'];
+      var parts = location.pathname.split('/');          // ['', 'taskmaster', ...]
+      var first = (parts[1] || '').toLowerCase();
+      for (var i = 0; i < dirs.length; i++) {
+        if (first === dirs[i].toLowerCase() && parts[1] !== dirs[i]) {
+          parts[1] = dirs[i];
+          var path = parts.join('/');
+          if (parts.length === 2) path += '/';
+          location.replace(path + location.search + location.hash);
+          return;
+        }
+      }
+    })();
+  </script>
+  <style>
+    body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+      font-family:system-ui,-apple-system,'Segoe UI',sans-serif; background:#1A1B2E; color:#EEEEF8; text-align:center; }
+    h1 { font-size:3rem; margin:0 0 .5rem; }
+    p { color:#8888AA; margin:0 0 1.5rem; }
+    a { color:#FF8AAA; margin:0 .6rem; }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>404</h1>
+    <p>Sorry, this page doesn&rsquo;t exist.</p>
+    <a href="/">CU-Dater</a> <a href="/TaskMaster/">TaskMaster</a> <a href="/SPCoolApps/">SPCoolApps</a>
+  </div>
+</body>
+</html>
